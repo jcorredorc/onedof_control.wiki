@@ -1,10 +1,8 @@
 # Tutorial ros_control
 
-## Cómo ver los controladores - controller manager
+## ros_control services - controller manager
 
-Ver controladores
-
-todos los controladores disponibles:
+Ver todos los controladores disponibles en ros_control:
 
 <https://github.com/ros-controls/ros_controllers>
 
