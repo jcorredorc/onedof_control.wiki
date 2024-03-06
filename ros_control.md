@@ -2,25 +2,22 @@
 
 ## Cómo ver los controladores - controller manager
 
-
 Ver controladores
 
 todos los controladores disponibles:
 
-https://github.com/ros-controls/ros_controllers
+<https://github.com/ros-controls/ros_controllers>
 
+parar e iniciar controladores [aquí](http://wiki.ros.org/ros_control/Tutorials/Loading%20and%20starting%20controllers%20through%20service%20calls)
 
+Para revisar [info](http://wiki.ros.org/rosservice) de los servicios en general y para el nodo controller_manager ver [aquí](http://wiki.ros.org/controller_manager)
 
-parar e iniciar controladores
-http://wiki.ros.org/ros_control/Tutorials/Loading%20and%20starting%20controllers%20through%20service%20calls
+```
+rosservice args /service_name
+rosservice call /service_name service-args
+```
 
-
-Para revisar [info](http://wiki.ros.org/rosservice) de los servicios en general y para el nodo controller_manager ver [aqui](http://wiki.ros.org/controller_manager)
-
-$ rosservice args /service_name
-$ rosservice call /service_name service-args
-
-Cargar otros controladores
+## Ejemplos
 
 ```
 $ rosservice list
@@ -62,7 +59,6 @@ controller:
 
 ```
 
-
 Parar el controlador
 
 ```
@@ -85,15 +81,11 @@ timeout: 0.0"
 ok: True
 ```
 
-
-
-
 Ver el estado de los controladores con `controller_manager`
 
 ```
 rosrun controller_manager controller_manager list
 ```
-
 
 Ver la info de los controladores en una GUI
 
